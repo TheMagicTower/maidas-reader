@@ -1,11 +1,21 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "maidas-reader",
+  "description": "Browse and read MAiDAS-compatible websites from Claude Code.",
+  "owner": {
+    "name": "TheMagicTower"
+  },
   "plugins": [
     {
       "name": "maidas-reader",
-      "repository": "https://github.com/TheMagicTower/maidas-reader",
       "description": "Browse and read MAiDAS-compatible websites from Claude Code. Discover APIs, read schemas, list resources, and fetch documents in Markdown.",
       "version": "0.1.0",
-      "author": "TheMagicTower"
+      "author": {
+        "name": "TheMagicTower"
+      },
+      "source": ".",
+      "repository": "https://github.com/TheMagicTower/maidas-reader",
+      "keywords": ["maidas", "markdown", "api", "reader", "ai", "data-access"]
     }
   ]
 }

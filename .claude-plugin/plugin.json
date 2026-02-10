@@ -2,7 +2,10 @@
   "name": "maidas-reader",
   "description": "Browse and read MAiDAS (Markdown AI Data Access Standard) compatible websites. Discover site structure, read schemas, list resources, and fetch individual documents — all in Markdown.",
   "version": "0.1.0",
-  "author": "TheMagicTower",
+  "author": {
+    "name": "TheMagicTower"
+  },
   "repository": "https://github.com/TheMagicTower/maidas-reader",
-  "keywords": ["maidas", "markdown", "api", "reader", "ai", "data-access"]
+  "keywords": ["maidas", "markdown", "api", "reader", "ai", "data-access"],
+  "skills": "./skills/"
 }
