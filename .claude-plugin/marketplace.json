@@ -1,0 +1,11 @@
+{
+  "plugins": [
+    {
+      "name": "maidas-reader",
+      "repository": "https://github.com/TheMagicTower/maidas-reader",
+      "description": "Browse and read MAiDAS-compatible websites from Claude Code. Discover APIs, read schemas, list resources, and fetch documents in Markdown.",
+      "version": "0.1.0",
+      "author": "TheMagicTower"
+    }
+  ]
+}
